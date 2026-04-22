@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@android:drawable/ic_menu_today"
+            android:title="Home" />
+        <item
+            android:id="@+id/nav_issue_challan"
+            android:icon="@android:drawable/ic_menu_gallery"
+            android:title="Generate Deposit Slip" />
+
+        <item
+            android:id="@+id/nav_my_challan"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Offline Tickets" />
+        <item
+            android:id="@+id/nav_pay"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="Pay Challan" />
+
+<!--        <item-->
+<!--            android:id="@+id/myChallans"-->
+<!--            android:icon="@android:drawable/ic_menu_sort_by_size"-->
+<!--            android:title="My Challans" />-->
+
+        <item
+            android:id="@+id/reports"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="Online Reporting" />
+        <item
+            android:id="@+id/nav_history"
+            android:icon="@android:drawable/ic_menu_sort_alphabetically"
+            android:title="Pair Bluetooth" />
+<!--        <item-->
+<!--            android:id="@+id/nav_data"-->
+<!--            android:icon="@android:drawable/ic_menu_recent_history"-->
+<!--            android:title="Enable Data" />-->
+        <item
+            android:id="@+id/nav_test"
+            android:icon="@android:drawable/ic_input_get"
+            android:title="Test Print" />
+
+
+    </group>
+
+    <item android:title="App Settings">
+        <menu>
+            <item
+                android:id="@+id/nav_density"
+                android:icon="@android:drawable/btn_radio"
+                android:title="Printer Density" />
+
+            <item
+                android:id="@+id/nav_sync"
+                android:icon="@android:drawable/stat_notify_sync"
+                android:title="Sync" />
+            <item
+                android:id="@+id/nav_sign_out"
+                android:icon="@android:drawable/ic_menu_revert"
+                android:title="Sign Out" />
+
+        </menu>
+    </item>
+
+</menu>

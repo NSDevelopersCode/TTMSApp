@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_color">#ff3f51b5</color>
+    <color name="Green">#ff00a50c</color>
+
+    <!--    <color name="primary_color">#FFA800</color>-->
+    <color name="secondary_color">#004976</color>
+    <color name="secondary_color2">#7487ad</color>
+    <!--    <color name="secondary_color"> #324F9F</color>-->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#324F9F</color>
+    <color name="purple_700">#324F9F</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="color_bg_home">#ff366fb7</color>
+    <color name="Grey">#ffd3d3d3</color>
+    <color name="statusColor">#ff004890</color>
+    <color name="switchTrack">#ffffd600</color>
+    <color name="Sumarycolor">#ff004890</color>
+    <color name="lightgrey">#ffa9a9a9</color>
+    <color name="lightblack">#ff191919</color>
+    <color name="color_adapter_background">#fff8f8f8</color>
+    <color name="print">#fff57c00</color>
+
+
+    <color name="your_color_on">#00FF00</color> <!-- Replace with your desired color for "ON" state -->
+    <color name="your_color_off">#FF0000</color> <!-- Replace with your desired color for "OFF" state -->
+
+    <color name="colorPrimaryDark">#008577</color>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorAccent">#324F9F</color>
+
+    <color name="bbb">#4c4b4b</color>
+    <color name="paym">#f5f5f5</color>
+    <color name="background">#EDEDED</color>
+    <color name="wel">#00695c</color>
+    <color name="red">#c40000</color>
+    <color name="inside">#d9d9d9</color>
+    <color name="White">#ffffff</color>
+    <color name="Black">#000000</color>
+    <color name="Yellow">#ffd068</color>
+    <color name="blue">#00abea</color>
+    <color name="bluetr">#9900abea</color>
+    <color name="button_color">#c4d600</color>
+    <color name="fb">#3B5998</color>
+    <color name="main_color_500">#1a8f3e97</color>
+    <color name="main_color_grey_600">@color/material_grey_600</color>
+    <color name="transperent">#80ffffff</color>
+    <color name="transperent2">#807575</color>
+    <color name="dd">#E8E8E8</color>
+    <color name="whi">#F5F5DC</color>
+    <color name="grey">#6a6a6a</color>
+    <color name="line">#A9A9A9</color>
+    <color name="green_1">#4CAF50</color>
+
+    <color name="colorAccent2">#decba4</color>
+    <color name="tr_red">#BA0C29</color>
+    <color name="colorAccent1">#1094F7</color>
+    <color name="blutrans2">#501094F7</color>
+    <color name="blutrans">#991094F7</color>
+    <color name="yellow">#FF9800</color>
+    <color name="green">#09B76B</color>
+    <color name="orange">#FFA500</color>
+
+    <color name="colorPrimaryDark1">#1094F7</color>
+    <!--  <color name="colorPrimaryDark">#A9A9A9</color>-->
+    <color name="colorPrimary1">#ffffff</color>
+    <!-- <color name="colorAccent">#757575</color>-->
+    <color name="black">#000</color>
+    <color name="violet">#AB8CE4</color>
+    <color name="violet2">#7a69eb</color>
+    <color name="bl">#99E3DF</color>
+    <color name="greytr">#996a6a6a</color>
+    <color name="ddd">#ddd</color>
+    <color name="blu">#193554</color>
+
+</resources>

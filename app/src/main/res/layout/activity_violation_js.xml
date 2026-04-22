@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white"
+    android:focusableInTouchMode="true">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="70.0dip"
+        android:background="?colorPrimary">
+
+        <ImageView
+            android:id="@id/iv_back_icon"
+            android:layout_width="@dimen/back_icon_dimension"
+            android:layout_height="@dimen/back_icon_dimension"
+            android:contentDescription="TODO"
+            android:src="@drawable/back_icon"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/txt_generate_challan_header"
+            android:textColor="@color/white"
+            android:textSize="20.0dip"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@id/imageviewMenu"
+            android:layout_width="40.0dip"
+            android:layout_height="40.0dip"
+            android:layout_gravity="end"
+            android:contentDescription="TODO"
+            android:layout_marginRight="10.0dip"
+
+            android:src="@drawable/menuicon" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <RelativeLayout
+        android:id="@id/headerrelativeLayout"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toolbar"
+        android:layout_marginTop="10.0dip"
+        android:layout_marginBottom="15.0dip"
+        android:gravity="center"
+        android:paddingLeft="10.0dip"
+        android:paddingRight="10.0dip">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:text="@string/violationinormationheader"
+            android:textAllCaps="true"
+            android:textColor="@color/black"
+            android:textSize="16.0dip"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <View
+        android:id="@id/view"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        android:layout_below="@id/headerrelativeLayout"
+        android:background="@color/Grey" />
+
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/bottomRelativeLayout"
+        android:layout_below="@id/view"
+        android:layout_marginTop="5.0dip"
+        android:layout_marginBottom="10.0dip"
+        android:paddingLeft="10.0dip"
+        android:paddingRight="10.0dip">
+
+        <TextView
+            android:id="@id/selection_header_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/selection_header_title"
+            android:textColor="@color/Sumarycolor" />
+
+        <EditText
+            android:id="@id/etSearch"
+            android:layout_width="fill_parent"
+            android:layout_height="45.0dip"
+            android:layout_below="@id/selection_header_title"
+            android:layout_marginTop="5.0dip"
+            android:background="@drawable/spinner"
+            android:hint="SEARCH FOR VIOLATIONS"
+            android:inputType="numberDecimal"
+            android:paddingLeft="10.0dip" />
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/etSearch"
+            android:id="@+id/llll"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="5.0dip"
+            android:background="@color/white"
+            android:orientation="vertical"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <LinearLayout
+                android:id="@+id/lv2"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+
+                android:layout_below="@+id/etSearch"
+                android:background="@color/secondary_color"
+                android:padding="2dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/text_size_10"
+                        android:gravity="center"
+                        android:text="رقم"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/text_size_14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="خلاف ورزی"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/text_size_14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/text_size_10"
+                        android:text="کوڈ"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/text_size_14"
+                        android:textStyle="bold" />
+
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+            <ListView
+                android:id="@+id/lv"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_above="@+id/lv02"
+                android:layout_below="@+id/lv2"
+                android:clipToPadding="false"
+                android:layout_marginBottom="@dimen/_40sdp"
+                android:fadeScrollbars="false"
+                android:numColumns="3"
+                android:padding="8dp"
+
+                android:scrollbarSize="8dp"
+                android:scrollbarStyle="insideInset"
+                android:scrollbarThumbVertical="@android:color/darker_gray"
+                android:scrollbarTrackVertical="@android:color/transparent"
+                android:verticalSpacing="@dimen/gridview_vertical_spacing" />
+       <!--     <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/list_violator_info_selection"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10.0dip"
+                android:background="@color/white"
+                android:scrollbarTrackVertical="@color/cardview_shadow_start_color"
+                android:stackFromBottom="true" />-->
+        </LinearLayout>
+
+    </RelativeLayout>
+    <LinearLayout
+        android:id="@+id/lvl"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+android:layout_marginBottom="@dimen/_10sdp"
+        android:layout_above="@+id/bottomRelativeLayout"
+        android:background="@color/primary_color"
+        android:padding="2dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/text_size_10"
+                android:gravity="left"
+                android:text="کل : 0"
+                android:id="@+id/total"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_size_14"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/text_size_10"
+                android:text="کل رقم : 0"
+                android:gravity="right"
+                android:layout_gravity="right"
+                android:id="@+id/count"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_size_14"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@id/bottomRelativeLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="45.0dip"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="0.0dip"
+        android:paddingLeft="10.0dip"
+        android:paddingRight="10.0dip">
+
+        <ImageView
+            android:id="@id/btn1"
+            android:layout_width="150.0dip"
+            android:layout_height="40.0dip"
+            android:background="@drawable/cancelfooter"
+            />
+
+        <ImageView
+            android:id="@id/btn2"
+            android:layout_width="150.0dip"
+            android:layout_height="40.0dip"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentRight="true"
+            android:background="@drawable/nextfoter" />
+    </RelativeLayout>
+</RelativeLayout>

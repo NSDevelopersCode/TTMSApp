@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent">
+
+    <RelativeLayout
+        android:id="@id/Relative_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@id/bottmRelativeLayout"
+            android:layout_width="fill_parent"
+            android:layout_height="40.0dip"
+            android:layout_gravity="center"
+            android:layout_marginTop="12.0dip"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@id/txt_challan"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:text="@string/eTicket"
+                android:textColor="@color/black"
+                android:textSize="20.0dip"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@id/txt_status_payment343"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/bottmRelativeLayout"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="6.0dip"
+            android:hint="@string/status"
+            android:textColor="@color/Green"
+            android:textSize="25.0dip"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@id/txt_handoverstatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_status_payment343"
+            android:layout_centerHorizontal="true"
+            android:layout_marginLeft="8.0dip"
+            android:layout_marginTop="6.0dip"
+            android:layout_marginBottom="6.0dip"
+            android:gravity="center_horizontal"
+            android:lines="2"
+            android:maxLines="2"
+            android:textColor="@color/Green"
+            android:textSize="19.0dip"
+            android:textStyle="bold" />
+
+        <TableLayout
+            android:id="@id/tableSummary"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_handoverstatus"
+            android:layout_marginTop="6.0dip"
+            android:stretchColumns="1">
+
+            <TableRow
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@id/txt_ticket"
+                    android:layout_width="120.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8.0dip"
+                    android:text="Challan Id"
+                    android:textColor="@color/statusColor"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/txt_challan99999999"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:hint="Challan Id"
+                    android:maxLines="2"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@id/date"
+                    android:layout_width="120.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8.0dip"
+                    android:text="Date"
+                    android:textColor="@color/statusColor"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/txt_dateSumary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="2"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@id/txt_amount"
+                    android:layout_width="120.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8.0dip"
+                    android:text="Fine Amount"
+                    android:textColor="@color/statusColor"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/Txt_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="2"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@id/SargentName"
+                    android:layout_width="120.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8.0dip"
+                    android:text="Warden Name"
+                    android:textColor="@color/statusColor"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/txt_SargentName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="2"
+                    android:textColor="@color/Green"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@id/violatorName"
+                    android:layout_width="120.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8.0dip"
+                    android:text="Violator Name"
+                    android:textColor="@color/statusColor"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/txt_violatorName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.75"
+                    android:gravity="left"
+                    android:maxLines="2"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@id/ViolatorMobile"
+                    android:layout_width="120.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8.0dip"
+                    android:text="Violator Mobile"
+                    android:textColor="@color/statusColor"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/txt_ViolatorMobile"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="2"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@id/RegNo343"
+                    android:layout_width="120.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8.0dip"
+                    android:text="Reg No"
+                    android:textColor="@color/statusColor"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/txt_RegNo343"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="2"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@id/DocNo343"
+                    android:layout_width="120.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8.0dip"
+                    android:text="Document No"
+                    android:textColor="@color/statusColor"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/txt_DocNo343"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="2"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@id/DocType343"
+                    android:layout_width="120.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8.0dip"
+                    android:text="Document Type"
+                    android:textColor="@color/statusColor"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/txt_DocType343"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="2"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <!--  <TableRow
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content">
+
+                  <TextView
+                      android:id="@id/Zone545"
+                      android:layout_width="120.0dip"
+                      android:layout_height="wrap_content"
+                      android:layout_marginLeft="8.0dip"
+                      android:text="Zone"
+                      android:textColor="@color/statusColor"
+                      android:textStyle="bold" />
+
+                  <TextView
+                      android:id="@id/txt_Zone545"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:hint="Zone"
+                      android:maxLines="2"
+                      android:textColor="@color/black"
+                      android:textStyle="bold" />
+              </TableRow>
+
+              <TableRow
+                  android:layout_width="fill_parent"
+                  android:layout_height="wrap_content">
+
+                  <TextView
+                      android:id="@id/PS545"
+                      android:layout_width="120.0dip"
+                      android:layout_height="wrap_content"
+                      android:layout_marginLeft="8.0dip"
+                      android:text="Police Station"
+                      android:textColor="@color/statusColor"
+                      android:textStyle="bold" />
+
+                  <TextView
+                      android:id="@id/txt_PS545"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:hint="Police Station"
+                      android:maxLines="2"
+                      android:textColor="@color/black"
+                      android:textStyle="bold" />
+              </TableRow>-->
+        </TableLayout>
+
+        <LinearLayout
+            android:id="@id/print"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tableSummary"
+            android:layout_marginTop="4.0dip"
+            android:layout_marginBottom="4.0dip"
+            android:visibility="visible">
+
+            <TextView
+                android:id="@id/summary_print"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/print"
+                android:clickable="true"
+                android:gravity="center"
+                android:paddingTop="4.0dip"
+                android:paddingBottom="4.0dip"
+                android:text="Print"
+                android:textColor="@color/white"
+                android:textSize="18.0dip"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="2.0dip"
+            android:layout_below="@id/print"
+            android:background="@color/color_bg_home" />
+    </RelativeLayout>
+</RelativeLayout>

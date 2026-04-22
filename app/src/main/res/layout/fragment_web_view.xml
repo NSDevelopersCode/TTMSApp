@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@color/white">
+
+
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@id/toolbar"
+            android:layout_width="fill_parent"
+            android:layout_height="70.0dip"
+            android:background="?colorPrimary">
+
+            <ImageView
+                android:id="@id/iv_back_icon"
+                android:layout_width="@dimen/back_icon_dimension"
+                android:layout_height="@dimen/back_icon_dimension"
+                android:contentDescription="TODO"
+                android:src="@drawable/back_icon"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:id="@id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="Online Reporting"
+                android:textColor="@color/white"
+                android:textSize="20.0dip"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@id/imageviewMenu"
+                android:layout_width="40.0dip"
+                android:layout_height="40.0dip"
+                android:layout_gravity="end"
+                android:layout_marginRight="10.0dip"
+                android:contentDescription="TODO"
+                android:src="@drawable/menuicon" />
+        </androidx.appcompat.widget.Toolbar>
+
+        <Button
+            android:id="@+id/btnPrint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:text="print" />
+
+
+     <WebView
+            android:id="@+id/webView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+
+            android:layout_below="@id/toolbar" />
+
+
+       <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone" />
+
+    </RelativeLayout>

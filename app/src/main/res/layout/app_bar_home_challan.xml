@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainLinearLayout"
+    android:layout_width="fill_parent"
+
+    android:layout_height="fill_parent">
+
+    <LinearLayout
+        android:id="@+id/ll1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/secondary_color"
+        android:orientation="horizontal">
+
+
+        <TextView
+            android:id="@+id/tv2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingLeft="@dimen/_10sdp"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12sdp" />
+        />
+
+        <TextView
+            android:id="@+id/tv3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text=""
+            android:textColor="@color/white"
+
+            android:textSize="@dimen/_12sdp" />
+        />
+
+        <TextView
+            android:id="@+id/tv1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="right"
+            android:paddingRight="@dimen/_10sdp"
+
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12sdp" />
+    </LinearLayout>
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="80.0dip"
+        android:layout_below="@+id/ll1"
+
+
+        android:background="@color/secondary_color">
+
+
+        <ImageView
+            android:id="@id/iv_back_icon"
+            android:layout_width="60.0dip"
+            android:layout_height="60.0dip"
+            android:contentDescription="TODO"
+            android:src="@drawable/header_itp_logo"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/txt_welcometoechallan"
+            android:textColor="@color/white"
+            android:textSize="16.0dip"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@id/imageviewMenu"
+            android:layout_width="30.0dip"
+            android:layout_height="30.0dip"
+            android:layout_gravity="end"
+            android:layout_marginRight="10.0dip"
+            android:contentDescription="TODO"
+            android:src="@drawable/menuicon" />
+
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <include layout="@layout/content_home_challan" />
+</RelativeLayout>

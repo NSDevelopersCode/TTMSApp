@@ -1,0 +1,166 @@
+<resources>
+    <color name="spinner_icon_color">#FF0000</color>
+    <color name="spinner_text_color">#000000</color>
+    <string name="app_name">KP TTMS</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="btn_Signin">SIGN IN</string>
+    <string name="login_footer">© 2023 A2Z.All rights reserved</string>
+    <string name="txt_footer">"Traffic Ticketing Management System
+Khyber Pakhtunkhwa"</string>
+    <string name="txt_todaysummary">"Today's Summary"</string>
+    <string name="totalchallan">Total Challans :</string>
+    <string name="totalwarn">Total Warnings :</string>
+    <string name="paidchallan">Paid Challan :</string>
+    <string name="unpaidchallan">Unpaid Challan :</string>
+    <string name="totalamount">Total Amount :</string>
+    <string name="totalpaidamount">Total Paid Amount :</string>
+    <string name="impounded">Impounded :</string>
+    <string name="underage">Under Age :</string>
+    <string name="vip_tickets">VIP Tickets :</string>
+    <string name="eTicket">e-Challan ID:</string>
+
+    <string name="forgot_pass">Forgot Password</string>
+    <string name="txt_welcometoechallan">Welcome to TTMS</string>
+    <string name="txt_generate_challan_header">Generate Challan</string>
+    <string name="violatorInfoheader">Violator Information</string>
+    <string name="txt_under_age">Under Age</string>
+    <string name="vehicleInfoheader">VEHICLE INFORMATION</string>
+    <string name="txt_liesence">License</string>
+    <string name="txt_route_permit">Route Permit</string>
+    <string name="txt_registration_book">Reg. Book</string>
+    <string name="txt_vehicle_types">Vehicle Types</string>
+    <string name="violationinormationheader">VIOLATION INFORMATION</string>
+    <string name="selection_header_title">Please Select Violations(Max. 5)</string>
+    <string name="reviewchallaninfo">REVIEW CHALLAN INFO</string>
+    <string name="violatorinfotitle"><u>Violator Information</u>.</string>
+    <string name="violatorname">Violator Name:</string>
+    <string name="violatorMobile">Violator Mobile</string>
+    <string name="violatorReg">Reg #</string>
+    <string name="violatorcnic">Violator CNIC:</string>
+    <string name="violatorCnic">Enter Violator CNIC (3135846484)</string>
+    <string name="documenttype">Document Type:</string>
+    <string name="totalpayable">Total Amount:</string>
+    <string name="txt_zone">Zone</string>
+    <string name="txt_naka">Warning Desc.</string>
+    <string name="violationdetail"><u>Violation(s) Detail:</u></string>
+    <string name="status">Status:</string>
+    <string name="warden">Warden</string>
+
+    <string name="btn_close">CLOSE</string>
+    <string name="txt_header_login">"Traffic Challan Management System
+KP Traffic Police"</string>    <string name="Date">TODAY :</string>
+    <string name="Fine">Fine:</string>
+    <string name="PASSWORD">PASSWORD</string>
+    <string name="USER_NAME">USERNAME</string>    <string name="checkboxbtn_remember_me">Remember me</string>
+
+    <string name="previous">Previous</string>
+    <string name="txt_documents_handover">"Document's Handover"</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <string name="text1">Traffic Ticketing Management System</string>
+    <string name="text2">Khyber Pakhtunkhwa</string>
+    <string name="text3">Ticketing Officer Login</string>
+    <string name="text4">Login In With Authorized Credentials</string>
+    <string name="text5">www.a2zepayments.com</string>
+    <string name="text6"></string>
+    <string name="text7">Authorize Device</string>
+    <string name="text8">Device Authorization</string>
+    <string name="text9">Enter 4 Digit Code</string>
+    <string name="text10">Resend</string>
+    <string name="text11">Issue Challan</string>
+    <string name="text12">Pay Challan</string>
+    <string name="text13">Payment Verification</string>
+    <string name="text14">Total Issued Challan </string>
+
+    <string name="textCall">091 5881586</string>
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">User Id</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Login</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+
+    <string name="app_title">BlueTooth Demo</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!--main_activity-->
+    <string name="connect">Search for and connect a Bluetooth printer</string>
+    <string name="txt_content">&quot;&quot;</string>
+    <string name="choose_paper_width">Paper width:</string>
+    <string name="width1">58mm</string>
+    <string name="width2">80mm</string>
+    <string name="printhex">HEX</string>
+    <string name="btnSend">Send Data</string>
+    <string name="btn_test">Print Test</string>
+    <string name="btn_prtbmp">Print Picture</string>
+    <string name="printpicture">Graphical Print</string>
+    <string name="chosecommand">Please select instruction</string>
+    <string name="btnClose">Close</string>
+    <string name="contentdescription"></string>
+    <string name="btn_prttable">Print Form</string>
+    <string name="Smallticketprinting">Small Ticket Printing</string>
+    <string name="btn_prtcode">Print 1D/2D Codebar</string>
+    <string name="btn_scqr">Generate QR Code Print</string>
+    <string name="btn_dyca">Turn on the camera</string>
+    <string name="input">Please enter a print!</string>
+    <string name="choose_printcoding"></string>
+    <string name="big5">BIG5</string>
+    <string name="thai">Thai</string>
+    <string name="kor">Korean</string>
+    <string name="gbk12">Simplified</string>
+
+    <!--  DeviceListActivity -->
+    <string name="scanning">Scanning Device&#8230;</string>
+    <string name="select_device">Select the connected device</string>
+    <string name="none_paired">No matching devices</string>
+    <string name="none_found">No device found</string>
+    <string name="title_paired_devices">Match equipment</string>
+    <string name="title_other_devices">Other useful equipment</string>
+    <string name="button_scan">Scanning device</string>
+
+    <!--  Message -->
+    <string name="msg_state">Input Error!</string>
+    <string name="empty1">Input is empty, in the text box to enter the content to be converted &#8230;</string>
+    <string name="empty">Input is empty</string>
+    <string name="not_connected">Please connect a Bluetooth printer</string>
+    <string name="bt_not_enabled_leaving">Bluetooth does not start, quit the program</string>
+    <string name="title_connecting">connecting…</string>
+    <string name="title_connected_to">connected: </string>
+    <string name="title_not_connected">Printer not connected</string>
+    <string name="Connecting">It is connected to a Bluetooth printer</string>
+    <string name="msg_statev1">Without a picture</string>
+    <string name="strLang">en</string>
+    <string name="camer">No pictures</string>
+    <string name="msg_error">Input errors, please check!</string>
+    <!--    Violation text -->
+    <string name="text15">ٹریفک کے اشاروں پر عمل نہ کرنا. </string>
+    <string name="text16">مقررہ رفتار سے تجاوز کرنا. </string>
+    <string name="text17">اوور ٹیکنگ جہاں ممنوع ہو. </string>
+    <string name="text18">لائسنس پیش کرنے سے انکار۔</string>
+    <string name="text19">لائسنس کے بغیر گاڑی چلانا.</string>
+    <string name="text20">ڈرائیونگ کے دوران موبائل فون کا استعمال.</string>
+    <!--    vehicle type icons name -->
+    <string name="icon1text">Motorcycle</string>
+    <string name="icon2text">Cycle</string>
+    <string name="icon3text">Motor Car</string>
+    <string name="icon4text">Jeep</string>
+    <string name="icon5text">Taxi</string>
+    <string name="icon6text">Bus</string>
+    <string name="icon7text">Truck</string>
+    <string name="icon8text">Dumper</string>
+    <string name="icon9text">Tractor</string>
+    <string name="icon10text">Trailer</string>
+    <string name="icon11text">Suzuki Pickup</string>
+    <string name="icon12text">Rickshaw</string>
+
+</resources>

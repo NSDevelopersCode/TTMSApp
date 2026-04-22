@@ -1,0 +1,22 @@
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### Android Studio ###
+*.apk
+*.aar
+*.ap_
+*.dex
+/captures/
+.externalNativeBuild
+.cxx
+
+### Local config ###
+local.properties

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- XML implementation of Card Layout -->
+<TableLayout android:id="@id/table"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6.0dip"
+    android:padding="@dimen/_10sdp"
+    android:stretchColumns="1"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@id/table1"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TableRow
+        android:id="@id/tableRow"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@id/tv1"
+            android:layout_width="120.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8.0dip"
+            android:text="Ticket#"
+            android:textColor="@color/statusColor"
+            android:textStyle="bold" />
+
+
+
+        <TextView
+            android:id="@id/tv3"
+            android:layout_width="120.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8.0dip"
+            android:gravity="right"
+            android:text="Service Charges"
+            android:textColor="@color/statusColor"
+            android:textStyle="bold" />
+    </TableRow>
+</TableLayout>

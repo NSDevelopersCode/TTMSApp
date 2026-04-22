@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@color/white">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="70.0dip"
+        android:background="?colorPrimary">
+
+        <ImageView
+            android:id="@id/iv_back_icon"
+            android:layout_width="@dimen/back_icon_dimension"
+            android:layout_height="@dimen/back_icon_dimension"
+            android:contentDescription="TODO"
+            android:src="@drawable/back_icon"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/txt_generate_challan_header"
+            android:textColor="@color/white"
+            android:textSize="20.0dip"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@id/imageviewMenu"
+            android:layout_width="40.0dip"
+            android:layout_height="40.0dip"
+            android:layout_gravity="end"
+            android:contentDescription="TODO"
+            android:layout_marginRight="10.0dip"
+            android:src="@drawable/menuicon" />
+    </androidx.appcompat.widget.Toolbar>
+
+
+
+    <LinearLayout
+        android:id="@id/headerrelativeLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toolbar"
+        android:layout_marginTop="10.0dip"
+        android:layout_marginBottom="15.0dip"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingLeft="10.0dip"
+        android:paddingRight="10.0dip">
+        <TextView
+            android:id="@+id/tv05"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/sub_title"
+            android:layout_gravity="center"
+            android:gravity="center"
+
+
+            ></TextView>
+        <TextView
+            android:id="@id/sub_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:text="eTicketID : "
+            android:gravity="center"
+            android:textAllCaps="true"
+            android:textColor="@color/black"
+            android:textSize="16.0dip"
+            android:textStyle="bold" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@id/ll01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/headerrelativeLayout"
+
+        android:orientation="horizontal">
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:background="@color/primary_color"
+            android:layout_gravity="center"
+            android:id="@+id/btn1"
+
+            android:text="HOME"></Button>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:textColor="@color/white"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:id="@+id/btn002"
+
+            android:background="@color/primary_color"
+
+            android:text="PRINT"></Button>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/white"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:background="@color/primary_color"
+
+            android:id="@+id/btn3"
+            android:text="PAY NOW"></Button>
+
+    </LinearLayout>
+
+    <View
+        android:id="@id/view"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        android:layout_below="@id/ll01"
+        android:background="@color/Grey" />
+
+    <RelativeLayout
+        android:id="@id/relativeLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/view"
+        android:layout_marginLeft="10.0dip"
+        android:layout_marginTop="10.0dip">
+
+        <TextView
+            android:id="@id/textv1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/violatorinfotitle"
+            android:textColor="@color/Sumarycolor" />
+
+        <TextView
+            android:id="@id/violatorname"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textv1"
+            android:layout_marginTop="10.0dip"
+            android:text="@string/violatorname"
+            android:textColor="@color/lightblack" />
+
+        <TextView
+            android:id="@id/txt_violator_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@id/violatorname"
+            android:layout_marginLeft="50.0dip"
+            android:layout_toRightOf="@id/violatorname"
+            android:text="@string/violatorname"
+            android:textColor="@color/Sumarycolor" />
+
+        <TextView
+            android:id="@id/mobile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_violator_cnic"
+            android:layout_marginTop="10.0dip"
+            android:text="@string/violatorMobile"
+            android:textColor="@color/lightblack" />
+
+        <TextView
+            android:id="@id/txt_mobile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@id/mobile"
+            android:layout_marginLeft="48.0dip"
+            android:layout_toRightOf="@id/mobile"
+            android:text="@string/violatorMobile"
+            android:textColor="@color/Sumarycolor" />
+
+        <TextView
+            android:id="@id/reg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mobile"
+            android:layout_marginTop="10.0dip"
+            android:text="@string/violatorReg"
+            android:textColor="@color/lightblack" />
+
+        <TextView
+            android:id="@id/txt_reg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@id/reg"
+            android:layout_marginLeft="107.0dip"
+            android:layout_toRightOf="@id/reg"
+            android:text="@string/violatorReg"
+            android:textColor="@color/Sumarycolor" />
+
+        <TextView
+            android:id="@id/violatorcnic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/violatorname"
+            android:layout_marginTop="10.0dip"
+            android:text="@string/violatorcnic"
+            android:textColor="@color/lightblack" />
+
+        <TextView
+            android:id="@id/txt_violator_cnic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_violator_name"
+            android:layout_alignBaseline="@id/violatorcnic"
+            android:layout_alignStart="@id/txt_violator_name"
+            android:layout_alignLeft="@id/txt_violator_name"
+            android:text="@string/violatorCnic"
+            android:textColor="@color/Sumarycolor" />
+
+        <TextView
+            android:id="@id/document_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/Total_payable"
+            android:layout_marginTop="10.0dip"
+            android:text="@string/documenttype"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@id/txt_documentType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@id/document_type"
+            android:layout_alignStart="@id/txt_violator_cnic"
+            android:layout_alignLeft="@id/txt_violator_cnic"
+            android:text="@string/documenttype"
+            android:textColor="@color/Sumarycolor" />
+
+        <TextView
+            android:id="@id/Total_payable"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/Zone"
+            android:layout_marginTop="10.0dip"
+            android:text="@string/totalpayable"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@id/txt_total_payable"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@id/Total_payable"
+            android:layout_alignStart="@id/txt_documentType"
+            android:layout_alignLeft="@id/txt_documentType"
+            android:layout_toRightOf="@id/Total_payable"
+            android:text="@string/totalpayable"
+            android:textColor="@color/Sumarycolor" />
+
+        <TextView
+            android:id="@id/Zone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/reg"
+            android:layout_marginTop="10.0dip"
+            android:text="@string/txt_zone"
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@id/txt_zone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@id/Zone"
+            android:layout_alignStart="@id/txt_documentType"
+            android:layout_alignLeft="@id/txt_documentType"
+            android:layout_toRightOf="@id/Zone"
+            android:text="@string/txt_zone"
+            android:textColor="@color/Sumarycolor" />
+
+        <TextView
+            android:id="@id/txt_naka_h"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/Zone"
+            android:layout_marginTop="10.0dip"
+            android:text="@string/txt_naka"
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@id/txt_naka"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBaseline="@id/txt_naka_h"
+            android:layout_alignStart="@id/txt_documentType"
+            android:layout_alignLeft="@id/txt_documentType"
+            android:layout_toRightOf="@id/txt_naka_h"
+            android:text="@string/txt_naka"
+            android:textColor="@color/Sumarycolor"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@id/sumary_heading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/relativeLayout"
+        android:layout_marginLeft="10.0dip">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10.0dip"
+            android:text="@string/violationdetail"
+            android:textColor="@color/Sumarycolor" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/sumary_heading"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="10.0dip"
+        android:layout_marginTop="5.0dip"
+        android:background="@color/white"
+        android:orientation="vertical"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <ListView
+            android:id="@id/list_review_challan_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10.0dip"
+            android:background="@color/white"
+            android:scrollbarTrackVertical="@color/cardview_shadow_start_color"
+            tools:listitem="@layout/item"
+
+            />
+    </LinearLayout>
+
+
+</RelativeLayout>

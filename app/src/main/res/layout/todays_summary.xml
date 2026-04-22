@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@color/white">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="70.0dip"
+        android:background="?colorPrimary">
+
+        <ImageView
+            android:id="@id/iv_back_icon"
+            android:layout_width="@dimen/back_icon_dimension"
+            android:layout_height="@dimen/back_icon_dimension"
+            android:contentDescription="TODO"
+            android:src="@drawable/back_icon"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:gravity="end"
+            android:text="@string/txt_todaysummary"
+            android:textColor="@color/white"
+            android:textSize="20.0dip"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@id/imageviewMenu"
+            android:layout_width="40.0dip"
+            android:layout_height="40.0dip"
+            android:layout_gravity="end"
+            android:contentDescription="TODO"
+            android:layout_marginRight="10.0dip"
+            android:src="@drawable/menuicon" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <RelativeLayout
+        android:id="@id/headerrelativeLayout"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toolbar"
+        android:layout_marginLeft="10.0dip"
+        android:layout_marginTop="10.0dip"
+        android:layout_marginRight="10.0dip"
+        android:layout_marginBottom="15.0dip"
+        android:gravity="center">
+
+        <TextView
+            android:id="@id/txt_today"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:text="@string/Date"
+            android:textAllCaps="true"
+            android:textColor="@color/black"
+            android:textSize="16.0dip"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@id/date_today_Sumary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="2.0dip"
+            android:layout_toEndOf="@id/txt_today"
+            android:layout_toRightOf="@id/txt_today"
+            android:hint="Date"
+            android:textAllCaps="true"
+            android:textColor="@color/black"
+            android:textSize="16.0dip"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <View
+        android:id="@id/view"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        android:layout_below="@id/headerrelativeLayout"
+        android:background="@color/Grey" />
+
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/view"
+        android:paddingRight="10.0dip">
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="40.0dip"
+                android:layout_marginLeft="10.0dip"
+                android:layout_marginRight="10.0dip"
+                android:layout_marginBottom="5.0dip"
+
+                android:background="@color/color_adapter_background"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:maxLines="1"
+                    android:text="@string/totalchallan"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+
+                <TextView
+                    android:id="@id/tvCount"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:maxLines="2"
+                    android:gravity="center"
+                    android:text="0"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="40.0dip"
+                android:layout_margin="10.0dip"
+                android:background="@color/color_adapter_background"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:maxLines="1"
+                    android:text="@string/totalwarn"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+
+                <TextView
+                    android:id="@id/txt_total_warning"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:maxLines="2"
+                    android:text="0"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="40.0dip"
+                android:layout_marginLeft="10.0dip"
+                android:layout_marginRight="10.0dip"
+                android:layout_marginBottom="5.0dip"
+
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:maxLines="1"
+                    android:text="@string/paidchallan"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+
+                <TextView
+                    android:id="@id/tvAmount"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:maxLines="2"
+                    android:text="0"
+                    android:gravity="center"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="40.0dip"
+                android:layout_marginLeft="10.0dip"
+                android:layout_marginRight="10.0dip"
+                android:layout_marginBottom="5.0dip"                android:background="@color/color_adapter_background"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:maxLines="1"
+                    android:text="@string/unpaidchallan"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+
+                <TextView
+                    android:id="@id/textView21"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:text=""
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="40.0dip"
+                android:layout_marginLeft="10.0dip"
+                android:layout_marginRight="10.0dip"
+                android:layout_marginBottom="5.0dip"                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:maxLines="1"
+                    android:text="@string/totalamount"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+
+                <TextView
+                    android:id="@id/textView23"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:text=""
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="40.0dip"
+                android:layout_marginLeft="10.0dip"
+                android:layout_marginRight="10.0dip"
+                android:layout_marginBottom="5.0dip"                android:background="@color/color_adapter_background"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:maxLines="1"
+                    android:text="@string/totalpaidamount"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+
+                <TextView
+                    android:id="@id/textView27"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:maxLines="2"
+                    android:gravity="center"
+                    android:text=""
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="40.0dip"
+                android:layout_marginLeft="10.0dip"
+                android:layout_marginRight="10.0dip"
+                android:layout_marginBottom="5.0dip"                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:maxLines="1"
+                    android:text="@string/impounded"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+
+                <TextView
+                    android:id="@id/textView34"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:maxLines="2"
+                    android:text=""
+                    android:gravity="center"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="40.0dip"
+                android:layout_marginLeft="10.0dip"
+                android:layout_marginRight="10.0dip"
+                android:layout_marginBottom="5.0dip"                android:background="@color/color_adapter_background"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:maxLines="1"
+                    android:text="@string/underage"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+
+                <TextView
+                    android:id="@id/textView36"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:text=""
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@id/Bottom"
+                android:layout_width="fill_parent"
+                android:layout_height="40.0dip"
+                android:layout_marginLeft="10.0dip"
+                android:layout_marginRight="10.0dip"
+                android:layout_marginBottom="5.0dip"
+
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:maxLines="1"
+                    android:text="@string/vip_tickets"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+
+                <TextView
+                    android:id="@id/textView41"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:maxLines="2"
+                    android:gravity="center"
+                    android:text=""
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="15.0dip" />
+            </LinearLayout>
+
+            <Button
+                android:id="@id/btn_ViewDetails"
+                android:layout_width="150.0dip"
+                android:layout_height="35.0dip"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="10.0dip"
+                android:background="@drawable/rounded_btn"
+                android:text="View Detail"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

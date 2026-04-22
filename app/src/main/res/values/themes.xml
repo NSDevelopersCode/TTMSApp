@@ -1,0 +1,51 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.TTMS_KPK" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/secondary_color</item>
+        <item name="colorPrimaryVariant">@color/secondary_color</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/secondary_color</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="Theme.TTMS_KPK.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.TTMS_KPK.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.TTMS_KPK.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+    <style name="ProgressBarStyle">
+        <item name="android:indeterminateDrawable">@drawable/button_progress_bar</item>
+        <item name="android:indeterminateDuration">1000</item>
+    </style>
+    <style name="CustomSwitch" parent="Widget.AppCompat.CompoundButton.Switch">
+
+        <item name="android:thumbTint">@color/white</item>
+
+        <!-- Unchecked state color -->
+<!--        <item name="android:tint">@color/red</item>-->
+
+
+        <!-- Color for the track (background) when the Switch is in the "ON" state -->
+<!--        <item name="android:thumbTint">@color/white</item>-->
+
+        <!-- Unchecked state color -->
+<!--        <item name="android:trackTint">@color/green</item>-->
+        <!-- Color for the track (background) when the Switch is in the "OFF" state -->
+<!--        <item name="android:trackTint">@color/your_color_off</item>-->
+<!--        &lt;!&ndash; Color for the track (background) when the Switch is in the "ON" state (for pre-Lollipop devices) &ndash;&gt;-->
+<!--        <item name="android:thumbTint">@color/your_color_on</item>-->
+<!--        &lt;!&ndash; Color for the track (background) when the Switch is in the "OFF" state (for pre-Lollipop devices) &ndash;&gt;-->
+<!--        <item name="android:trackTint">@color/your_color_off</item>-->
+        <!-- Color for the track (background) when the Switch is in the disabled state -->
+        <item name="android:disabledAlpha">0.1</item> <!-- Change the opacity as needed -->
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="fill_horizontal|center" android:start="4.0dip" android:end="4.0dip">
+        <shape android:tint="@drawable/switch_color_track" android:shape="rectangle">
+            <corners android:radius="10.0dip" />
+            <solid android:color="@color/switchTrack" />
+            <size android:height="20.0dip" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@color/white">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="70.0dip"
+        android:background="?colorPrimary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        >
+
+        <ImageView
+            android:id="@id/iv_back_icon"
+            android:layout_width="@dimen/back_icon_dimension"
+            android:layout_height="@dimen/back_icon_dimension"
+            android:contentDescription="TODO"
+            android:src="@drawable/back_icon"
+            android:textColor="@color/white" />
+
+        <ImageView
+            android:id="@id/imageviewMenu"
+            android:layout_width="40.0dip"
+            android:layout_height="40.0dip"
+            android:layout_gravity="end"
+            android:contentDescription="TODO"
+            android:layout_marginRight="10.0dip"
+            android:src="@drawable/menuicon" />
+
+        <TextView
+            android:id="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Deposit Details"
+            android:textColor="@color/white"
+            android:textSize="20.0dip"
+            android:textStyle="bold" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <TextView
+        android:id="@id/batchClose"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAlignment="center"
+        android:textColor="@color/statusColor"
+        android:textSize="18.0dip"
+
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <TableLayout
+        android:id="@id/table1"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="6.0dip"
+        android:stretchColumns="1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/batchClose">
+
+        <TableRow
+            android:id="@id/tableRow1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@id/txt_payment_Id"
+                android:layout_width="120.0dip"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8.0dip"
+                android:text="Slip No:"
+                android:textColor="@color/black"
+                android:textSize="18.0dip"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@id/payment_Id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="1001"
+                android:textColor="@color/black"
+                android:textSize="18.0dip"
+                android:textStyle="bold" />
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout
+        android:id="@id/table"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="6.0dip"
+        android:stretchColumns="1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/table1">
+
+        <TableRow
+            android:id="@id/tableRow"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@id/txt_challanId"
+                android:layout_width="120.0dip"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8.0dip"
+                android:text="Challan#"
+                android:textColor="@color/orange"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@id/txt_receivedAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:maxLines="2"
+                android:text="Amount"
+                android:textColor="@color/orange"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@id/txt_serviceCharges"
+                android:layout_width="120.0dip"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8.0dip"
+                android:gravity="right"
+                android:text="Service Charges"
+                android:textColor="@color/orange"
+                android:textStyle="bold" />
+        </TableRow>
+    </TableLayout>
+
+    <ListView
+        android:id="@id/detailList"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:divider="@drawable/divider"
+        android:scrollbarStyle="outsideOverlay"
+        android:fadeScrollbars="false"
+        android:scrollbarThumbVertical="@android:color/darker_gray"
+        android:scrollbarSize="8dp"
+        android:scrollbarTrackVertical="@android:color/transparent"
+        app:layout_constraintBottom_toTopOf="@id/total"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/table" />
+
+    <TableLayout
+        android:id="@id/total"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16.0dip"
+        android:layout_marginRight="16.0dip"
+        android:layout_marginBottom="8.0dip"
+        android:stretchColumns="1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TableRow
+            android:id="@id/tableRow12"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/underline">
+
+            <TextView
+                android:id="@id/txtCount"
+                android:layout_width="170.0dip"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:text="Total No. of Challans"
+                android:textColor="@color/orange"
+                android:textSize="18.0dip"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@id/ChallanCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:maxLines="1"
+                android:text="Total Challans"
+                android:textColor="@color/statusColor"
+                android:textSize="18.0dip"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:id="@id/tableRow13"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/underline">
+
+            <TextView
+                android:id="@id/txt_total_payment"
+                android:layout_width="120.0dip"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:text="Challan Amount"
+                android:textColor="@color/orange"
+                android:textSize="18.0dip"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@id/total_challanAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:maxLines="1"
+                android:text="Total Amount"
+                android:textColor="@color/statusColor"
+                android:textSize="18.0dip"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:id="@id/tableRow14"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/underline">
+
+            <TextView
+                android:id="@id/total_payment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:maxLines="1"
+                android:text="Total Service Charges"
+                android:textColor="@color/orange"
+                android:textSize="18.0dip"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@id/txt_fee"
+                android:layout_width="120.0dip"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:text="Fee Amount"
+                android:textColor="@color/statusColor"
+                android:textSize="18.0dip"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:id="@id/tableRow16"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/underline">
+
+            <TextView
+                android:id="@id/GrandTotalt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:maxLines="1"
+                android:text="Grand Total"
+                android:textColor="@color/orange"
+                android:textSize="22.0dip"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@id/GrandTotal"
+                android:layout_width="120.0dip"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:text="Total"
+                android:textColor="@color/statusColor"
+                android:textSize="22.0dip"
+                android:textStyle="bold" />
+        </TableRow>
+        <TableRow
+            android:id="@id/tableRow17"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+          >
+<!--            <Button-->
+<!--                android:id="@id/btn1"-->
+<!--                android:layout_width="0.0dip"-->
+<!--                android:layout_height="60.0dip"-->
+<!--                android:layout_marginEnd="2.0dip"-->
+<!--                android:layout_marginRight="2.0dip"-->
+<!--                android:gravity="left"-->
+<!--                android:text="close"-->
+<!--                android:layout_marginBottom="32.0dip" />-->
+
+<!--            <Button-->
+<!--                android:id="@id/btn2"-->
+<!--                android:layout_width="0.0dip"-->
+<!--                android:layout_height="0.0dip"-->
+<!--                android:layout_marginStart="2.0dip"-->
+<!--                android:gravity="right"-->
+<!--                android:layout_marginLeft="2.0dip"-->
+<!--                android:text="Print" />-->
+            <Button
+                android:id="@id/btn1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="close"
+                android:textSize="22.0dip"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@id/btn2"
+                android:layout_width="120.0dip"
+                android:layout_height="wrap_content"
+                android:text="Print"
+                android:textSize="22.0dip"
+                android:textStyle="bold" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView
+        android:id="@id/txt_Norecord"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No Record Found"
+        android:textColor="@color/black"
+        android:textSize="22.0dip"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/table1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

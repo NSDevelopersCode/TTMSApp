@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@color/white">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="70.0dip"
+        android:background="?colorPrimary">
+
+        <ImageView
+            android:id="@id/iv_back_icon"
+            android:layout_width="@dimen/back_icon_dimension"
+            android:layout_height="@dimen/back_icon_dimension"
+            android:layout_gravity="start"
+            android:contentDescription="TODO"
+            android:src="@drawable/back_icon"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/txt_documents_handover"
+            android:textColor="@color/white"
+            android:textSize="20.0dip"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@id/imageviewMenu"
+            android:layout_width="40.0dip"
+            android:layout_height="40.0dip"
+            android:layout_gravity="end"
+            android:contentDescription="TODO"
+            android:layout_marginRight="10.0dip"
+            android:src="@drawable/menuicon" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@id/linear"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_above="@id/bottom_relative"
+        android:layout_below="@id/toolbar"
+        android:orientation="vertical">
+
+        <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@id/linear1"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_above="@id/bottom_relative"
+            android:layout_below="@id/toolbar"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_marginTop="2.0dip"
+                android:layout_weight="1.0"
+                android:background="#ff2470ce"
+                android:orientation="horizontal"
+                android:paddingVertical="@dimen/image_sizes_padding"
+                android:paddingTop="@dimen/image_sizes_padding"
+                android:paddingBottom="@dimen/image_sizes_padding">
+
+                <ImageView
+                    android:id="@id/img_to_challlanB"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:src="@drawable/to_challan_branch_icon_test" />
+
+                <View
+                    android:layout_width="2.0dip"
+                    android:layout_height="fill_parent"
+                    android:background="@color/white" />
+
+                <ImageView
+                    android:id="@id/img_toViolator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:src="@drawable/to_violator_icon_test" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_marginTop="2.0dip"
+                android:layout_marginBottom="2.0dip"
+                android:layout_weight="1.5"
+                android:background="#ff2470ce"
+                android:paddingVertical="@dimen/image_sizes_padding"
+                android:paddingTop="@dimen/image_sizes_padding"
+                android:paddingBottom="@dimen/image_sizes_padding">
+
+                <ImageView
+                    android:id="@id/img_paymentVer"
+                    android:layout_width="fill_parent"
+                    android:layout_height="fill_parent"
+                    android:layout_weight="1.0"
+                    />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@id/bottom_relative"
+        android:layout_width="fill_parent"
+        android:layout_height="70.0dip"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="bottom|center"
+        android:background="@color/color_bg_home"
+        android:gravity="center">
+
+
+    </RelativeLayout>
+</RelativeLayout>
